@@ -12,7 +12,7 @@ function App() {
 
     return (
         <FeedbackProvider>
-        <Router>
+        <Router basename="/my-app">
         <Header />
         <div className='container'>
             <Routes>
